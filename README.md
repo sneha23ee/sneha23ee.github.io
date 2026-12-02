@@ -1,2 +1,2 @@
 # sneha23ee.github.io
-Robotics &amp; Autonomous Systems Engineering Portfolio
+Personal portfolio showcasing my journey, projects, technical skills, and research in Robotics, Embedded Systems, and Autonomous Technologies.
